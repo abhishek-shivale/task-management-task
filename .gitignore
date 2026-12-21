@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tmp
+tmp/
+
+# Rust / Cargo (backend)
+target/
+**/*.rs.bk
+*.pdb
+
+# Node / Next.js / TypeScript (task-management)
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.pnp
+.pnp.*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
