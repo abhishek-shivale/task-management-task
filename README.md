@@ -207,4 +207,11 @@ make build
 
 ## Screenshots
 
-_(Add 2–3 screenshots of the running frontend — Login/2FA screen, Admin task assignment view, and James Bond's Staff dashboard showing 3 tasks, `Cache: HIT`, and the `403 Forbidden` message — before final submission.)_
+### 1. Sign In (Email & Password)
+![Sign In Page](./docs/screenshots/sign-in-page.png)
+
+### 2. Two-Factor Verification (Email OTP)
+![Two-Factor Authentication Page](./docs/screenshots/2fapage.png)
+
+### 3. Task Management Dashboard
+![Task Management Dashboard](./docs/screenshots/task-dashboard.png)
